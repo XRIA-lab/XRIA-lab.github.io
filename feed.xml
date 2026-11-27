@@ -1,4 +1,108 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.2">Jekyll</generator><link href="https://xria-lab.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://xria-lab.github.io/" rel="alternate" type="text/html" /><updated>2026-11-09T11:37:01+00:00</updated><id>https://xria-lab.github.io/feed.xml</id><title type="html">XRIA Lab</title><subtitle>XRIA Lab: eXtended Reality and Industrial &amp; Intelligent Analytics for Human-Centered Industrial Systems. We develop AI-driven extended reality, simulation, and decision-support systems that make manufacturing safer, smarter, and more sustainable.</subtitle><entry><title type="html">We are hiring: postdoc in industrial energy flexibility (FLEXIVA)</title><link href="https://xria-lab.github.io/news/2026/11/04/flexiva-postdoc-open/" rel="alternate" type="text/html" title="We are hiring: postdoc in industrial energy flexibility (FLEXIVA)" /><published>2026-11-04T00:00:00+00:00</published><updated>2026-11-09T00:00:00+00:00</updated><id>https://xria-lab.github.io/news/2026/11/04/flexiva-postdoc-open</id><content type="html" xml:base="https://xria-lab.github.io/news/2026/11/04/flexiva-postdoc-open/"><![CDATA[<p>XRIA Lab is recruiting a <strong>postdoctoral researcher in Industrial Engineering and Management, specializing in energy flexibility in industrial operations</strong>.
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.2">Jekyll</generator><link href="https://xria-lab.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://xria-lab.github.io/" rel="alternate" type="text/html" /><updated>2026-11-27T20:08:27+00:00</updated><id>https://xria-lab.github.io/feed.xml</id><title type="html">XRIA Lab</title><subtitle>XRIA Lab: eXtended Reality and Industrial &amp; Intelligent Analytics for Human-Centered Industrial Systems. We develop AI-driven extended reality, simulation, and decision-support systems that make manufacturing safer, smarter, and more sustainable.</subtitle><entry><title type="html">MANUFACTOR consortium meets in Ancona: XRIA Lab presents progress in WP3</title><link href="https://xria-lab.github.io/news/2026/11/27/manufactor-general-assembly-ancona/" rel="alternate" type="text/html" title="MANUFACTOR consortium meets in Ancona: XRIA Lab presents progress in WP3" /><published>2026-11-27T00:00:00+00:00</published><updated>2026-11-27T00:00:00+00:00</updated><id>https://xria-lab.github.io/news/2026/11/27/manufactor-general-assembly-ancona</id><content type="html" xml:base="https://xria-lab.github.io/news/2026/11/27/manufactor-general-assembly-ancona/"><![CDATA[<p>On 23–24 November 2026, the partners of the Horizon Europe project <a href="/projects/manufactor">MANUFACTOR</a> met at Università Politecnica delle Marche (UNIVPM) in Ancona, Italy, for the project’s general assembly and six-month progress meeting.</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="The MANUFACTOR consortium at the general assembly in Ancona">
+    <img src="/images/news/manufactor-ga2026-ancona.jpg" style="
+        width: 900px;
+        max-height: unset;
+      " alt="The MANUFACTOR consortium at the general assembly in Ancona" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      The MANUFACTOR consortium at the general assembly in Ancona
+
+    </figcaption>
+  
+</figure>
+
+<p>Uppsala University leads Work Package 3 of MANUFACTOR, which develops the methodology for evaluating the need for human augmentation in manufacturing and the application potential of augmentation technologies. Kaveh Amouzgar presented an overview of WP3, and Maurice Lamb from the University of Skövde presented Task 3.1 on methodologies for human augmentation. Xingdi Tong and Jessica Lindblom presented progress in the two tasks led by Uppsala University.</p>
+
+<div class="cols" style="--cols: 2">
+  
+    
+    <div><figure class="figure">
+  <a class="figure-image" aria-label="Discussions during the progress meeting">
+    <img src="/images/news/manufactor-ga2026-discussion.jpg" style="
+        width: auto;
+        max-height: unset;
+      " alt="Discussions during the progress meeting" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      Discussions during the progress meeting
+
+    </figcaption>
+  
+</figure>
+</div>
+  
+    
+    <div><figure class="figure">
+  <a class="figure-image" aria-label="Task presentations at UNIVPM">
+    <img src="/images/news/manufactor-ga2026-presentation.jpg" style="
+        width: auto;
+        max-height: unset;
+      " alt="Task presentations at UNIVPM" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      Task presentations at UNIVPM
+
+    </figcaption>
+  
+</figure>
+</div>
+  
+</div>
+
+<p>Next steps include finalising the methodology in Task 3.1, and running experiments and collecting data to develop and calculate the indicators at UNIVPM and in the learning factory of TU Darmstadt (TUDa).</p>
+
+<p>The next general assembly will be hosted by Uppsala University on 9–10 June 2027. We thank UNIVPM for hosting the consortium in Ancona.</p>
+
+<div class="cols" style="--cols: 2">
+  
+    
+    <div><figure class="figure">
+  <a class="figure-image" aria-label="A working session of the consortium">
+    <img src="/images/news/manufactor-ga2026-session.jpg" style="
+        width: auto;
+        max-height: unset;
+      " alt="A working session of the consortium" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      A working session of the consortium
+
+    </figcaption>
+  
+</figure>
+</div>
+  
+    
+    <div><figure class="figure">
+  <a class="figure-image" aria-label="The consortium in Ancona">
+    <img src="/images/news/manufactor-ga2026-evening.jpg" style="
+        width: auto;
+        max-height: unset;
+      " alt="The consortium in Ancona" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      The consortium in Ancona
+
+    </figcaption>
+  
+</figure>
+</div>
+  
+</div>
+
+<div class="eu-funding">
+  <img src="/images/eu-funded-white.png" alt="Funded by the European Union" width="240" height="51" />
+  <p>
+    Funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them.
+  </p>
+</div>]]></content><author><name>kaveh-amouzgar</name></author><category term="projects" /><category term="horizon europe" /><category term="events" /><summary type="html"><![CDATA[On 23–24 November 2026, the partners of the Horizon Europe project MANUFACTOR met at Università Politecnica delle Marche (UNIVPM) in Ancona, Italy, for the project’s general assembly and six-month progress meeting.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://xria-lab.github.io/images/news/manufactor-ga2026-ancona-card.jpg" /><media:content medium="image" url="https://xria-lab.github.io/images/news/manufactor-ga2026-ancona-card.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">We are hiring: postdoc in industrial energy flexibility (FLEXIVA)</title><link href="https://xria-lab.github.io/news/2026/11/04/flexiva-postdoc-open/" rel="alternate" type="text/html" title="We are hiring: postdoc in industrial energy flexibility (FLEXIVA)" /><published>2026-11-04T00:00:00+00:00</published><updated>2026-11-09T00:00:00+00:00</updated><id>https://xria-lab.github.io/news/2026/11/04/flexiva-postdoc-open</id><content type="html" xml:base="https://xria-lab.github.io/news/2026/11/04/flexiva-postdoc-open/"><![CDATA[<p>XRIA Lab is recruiting a <strong>postdoctoral researcher in Industrial Engineering and Management, specializing in energy flexibility in industrial operations</strong>.
 The two-year, full-time position is part of the <a href="/projects/flexiva">FLEXIVA</a> project in the RESILIENT competence centre, co-financed by the Swedish Energy Agency, and is carried out in close collaboration with Scania.</p>
 
 <p>You will study how manufacturing companies can adapt when and how they use electricity to support the energy system while maintaining productivity, using approaches such as data analytics, simulation and digital twins, optimization, and AI-based decision support.</p>
