@@ -316,6 +316,40 @@
   orcid: 0000-0001-7534-0382
   plugin: orcid.py
   file: orcid.yaml
+- id: doi:10.1016/j.caeo.2026.100438
+  title: 'Integrating augmented reality into higher education: an exploratory study
+    of XR-supported learning for industrial maintenance'
+  authors:
+  - Sara Scheffer
+  - Kaveh Amouzgar
+  - Roy Beumer
+  - Justin Harms
+  - Kurt Matyas
+  publisher: Computers and Education Open
+  date: '2026-12-01'
+  link: https://doi.org/hcvqnt
+  type: paper
+  tags:
+  - extended reality
+  - education
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.procs.2026.10.631
+  title: Knowledge-Graph-Based Verification for Reliable LLM-Driven Discrete-Event
+    Simulation in Manufacturing
+  authors:
+  - Kaveh Amouzgar
+  - Amit Roy
+  - Thomas Schmitt
+  publisher: Procedia Computer Science
+  date: '2026-01-01'
+  link: https://doi.org/hcvqnv
+  type: paper
+  tags:
+  - simulation
+  - decision support
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1109/access.2025.3566442
   title: 'Augmented Reality for Machine Monitoring in Industrial Manufacturing: A
     Media Comparison in Terms of Efficiency, Effectiveness, and Satisfaction'
