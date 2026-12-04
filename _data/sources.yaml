@@ -4,6 +4,18 @@
 # Optional extra fields: image, description, tags, buttons.
 # Theme tags: extended reality, decision support, simulation, education
 
+- id: doi:10.1016/j.caeo.2026.100438
+  type: paper
+  tags:
+    - extended reality
+    - education
+
+- id: doi:10.1016/j.procs.2026.10.631
+  type: paper
+  tags:
+    - simulation
+    - decision support
+
 - id: doi:10.1016/j.jmsy.2026.02.015
   type: paper
   tags:
