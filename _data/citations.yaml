@@ -16,6 +16,11 @@
   plugin: sources.py
   file: sources.yaml
   type: paper
+  image: images/research/llm-des-framework.png
+  description: A generative AI framework in which LLM agents generate, adapt and evaluate
+    discrete-event simulation models of manufacturing systems from input data, with
+    human operators validating each stage, turning simulation into faster decision
+    support.
   tags:
   - simulation
   - decision support
