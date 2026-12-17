@@ -15,7 +15,13 @@ Publications are updated automatically from DOIs; see each member's page for the
 
 ## Featured
 
+### Extended reality
+
 {% include citation.html lookup="doi:10.1016/j.jmsy.2025.05.019" style="rich" %}
+
+### Simulation and decision support
+
+{% include citation.html lookup="doi:10.1016/j.jmsy.2026.02.015" style="rich" %}
 
 {% include section.html %}
 
