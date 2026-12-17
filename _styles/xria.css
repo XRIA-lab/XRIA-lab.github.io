@@ -152,5 +152,20 @@ details.thesis[open] .thesis-toggle::after {
 details.thesis .button-wrapper {
   justify-content: flex-start;
 }
+details.thesis .thesis-status {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--background-alt);
+  color: var(--dark-gray, #616161);
+  font-size: 0.85rem;
+  font-weight: var(--semi-bold, 600);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+details.thesis.thesis-filled .thesis-title {
+  opacity: 0.75;
+}
 
 /*# sourceMappingURL=xria.css.map */
