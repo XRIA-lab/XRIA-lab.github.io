@@ -9,8 +9,9 @@
 {% assign teaser = t.description | split: "
 
 " | first | strip %}
-<details class="thesis" id="{{ t.title | slugify }}">
+<details class="thesis{% if t.status == "filled" %} thesis-filled{% endif %}" id="{{ t.title | slugify }}">
   <summary>
+    {% if t.status == "filled" %}<span class="thesis-status">Filled</span>{% endif %}
     <h3 class="thesis-title">{{ t.title }}</h3>
     <p class="thesis-meta">
       {% if t.project %}
@@ -38,7 +39,7 @@
   <div class="thesis-description">
     {{ t.description | markdownify }}
   </div>
-  {% if contact.links.email %}
+  {% if contact.links.email and t.status != "filled" %}
     {% capture mail %}{{ contact.links.email }}?subject={{ "Master's thesis: " | append: t.title | url_encode | replace: "+", "%20" }}{% endcapture %}
     {% include button.html type="email" text="Contact about this thesis" link=mail %}
   {% endif %}
