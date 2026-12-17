@@ -12,34 +12,14 @@ We are always looking for motivated students, researchers, and industrial collab
 
 {% include section.html %}
 
-## Open positions
+## Positions
 
 ### Postdoc in industrial energy flexibility (FLEXIVA)
 
-**Application deadline: 27 November 2026** · Ref. UFV-PA 2026/3382 · Two years, full time · Uppsala
+**Applications closed** · Selection in progress · Ref. UFV-PA 2026/3382
 
-We are recruiting a postdoctoral researcher in Industrial Engineering and Management, specializing in energy flexibility in industrial operations.
-The position is part of the [FLEXIVA]({{ "projects/flexiva" | relative_url }}) project within RESILIENT, a national competence centre for resilient energy systems co-financed by the Swedish Energy Agency, and is carried out in close collaboration with Scania.
-
-The research concerns how manufacturing companies can adapt when and how they use electricity to meet the needs of the energy system while maintaining productivity, from energy-aware production planning, scheduling, and control to integrating flexibility into operations strategy, decision-making, and business models.
-Depending on the industrial case and your profile, the work can draw on data analytics, simulation and digital twins, optimization and AI-based decision support, and case study or mixed-methods research.
-The industrial case and research questions will be shaped jointly with Scania at the start of the project, so you will have a real opportunity to influence the direction of the research.
-
-We are looking for applicants with a recent PhD (normally within the last three years) in industrial engineering and management, operations management, production engineering, energy systems engineering, computer science, or a related field.
-See the full advertisement for duties, requirements, and how to apply.
-
-{%
-  include button.html
-  link="https://uu.varbi.com/en/what:job/jobID:987229/"
-  text="Read the ad and apply"
-  icon="fa-solid fa-arrow-up-right-from-square"
-%}
-{%
-  include button.html
-  type="email"
-  text="Questions? Contact Kaveh Amouzgar"
-  link="kaveh.amouzgar@angstrom.uu.se?subject=FLEXIVA%20postdoc%20(UFV-PA%202026%2F3382)"
-%}
+The call for a postdoctoral researcher in industrial energy flexibility within the [FLEXIVA]({{ "projects/flexiva" | relative_url }}) project closed on 27 November 2026, and the selection process is now under way.
+Thank you to everyone who applied. Applicants will be contacted through Uppsala University's recruitment system.
 
 {% include section.html %}
 
@@ -62,11 +42,15 @@ A fully funded PhD position at XRIA Lab will be announced soon.
 ## Master's thesis projects
 
 We supervise Master's theses in industrial engineering, XR, AI, simulation, and optimization, often connected to our research projects and industrial partners.
-The topics below are currently open. Click a topic to read the full description; please contact the person listed for each topic.
 
 {% assign open_theses = site.data.theses | where: "status", "open" %}
+{% assign filled_theses = site.data.theses | where: "status", "filled" %}
 {% assign main_theses = open_theses | where_exp: "t", "t.area == nil" %}
 {% assign sports_theses = open_theses | where: "area", "sports" %}
+
+{% if open_theses.size > 0 %}
+The topics below are currently open. Click a topic to read the full description; please contact the person listed for each topic.
+
 {% for thesis in main_theses %}
   {% include thesis.html thesis=thesis %}
 {% endfor %}
@@ -78,6 +62,19 @@ The optimization, reinforcement learning, and explainable AI methods we use in m
 These topics are led by [Pegah Rahimian]({{ "members/pegah-rahimian" | relative_url }}).
 
 {% for thesis in sports_theses %}
+  {% include thesis.html thesis=thesis %}
+{% endfor %}
+{% endif %}
+{% else %}
+All our current thesis topics have been filled. New topics will be posted here.
+{% endif %}
+
+{% if filled_theses.size > 0 %}
+### Filled topics
+
+These topics have been taken by students and are no longer available. Click a topic to read what the students are working on.
+
+{% for thesis in filled_theses %}
   {% include thesis.html thesis=thesis %}
 {% endfor %}
 {% endif %}
