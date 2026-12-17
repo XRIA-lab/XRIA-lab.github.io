@@ -1,4 +1,92 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.2">Jekyll</generator><link href="https://xria-lab.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://xria-lab.github.io/" rel="alternate" type="text/html" /><updated>2026-12-17T20:09:38+00:00</updated><id>https://xria-lab.github.io/feed.xml</id><title type="html">XRIA Lab</title><subtitle>XRIA Lab: eXtended Reality and Industrial &amp; Intelligent Analytics for Human-Centered Industrial Systems. We develop AI-driven extended reality, simulation, and decision-support systems that make manufacturing safer, smarter, and more sustainable.</subtitle><entry><title type="html">MANUFACTOR consortium meets in Ancona: XRIA Lab presents progress in WP3</title><link href="https://xria-lab.github.io/news/2026/11/27/manufactor-general-assembly-ancona/" rel="alternate" type="text/html" title="MANUFACTOR consortium meets in Ancona: XRIA Lab presents progress in WP3" /><published>2026-11-27T00:00:00+00:00</published><updated>2026-11-27T00:00:00+00:00</updated><id>https://xria-lab.github.io/news/2026/11/27/manufactor-general-assembly-ancona</id><content type="html" xml:base="https://xria-lab.github.io/news/2026/11/27/manufactor-general-assembly-ancona/"><![CDATA[<p>On 23–24 November 2026, the partners of the Horizon Europe project <a href="/projects/manufactor">MANUFACTOR</a> met at Università Politecnica delle Marche (UNIVPM) in Ancona, Italy, for the project’s general assembly and six-month progress meeting.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.2">Jekyll</generator><link href="https://xria-lab.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://xria-lab.github.io/" rel="alternate" type="text/html" /><updated>2026-12-17T20:10:43+00:00</updated><id>https://xria-lab.github.io/feed.xml</id><title type="html">XRIA Lab</title><subtitle>XRIA Lab: eXtended Reality and Industrial &amp; Intelligent Analytics for Human-Centered Industrial Systems. We develop AI-driven extended reality, simulation, and decision-support systems that make manufacturing safer, smarter, and more sustainable.</subtitle><entry><title type="html">XRIA Lab at IEEE TALE 2026: three papers on assessment in the age of generative AI</title><link href="https://xria-lab.github.io/news/2026/12/04/ieee-tale-2026/" rel="alternate" type="text/html" title="XRIA Lab at IEEE TALE 2026: three papers on assessment in the age of generative AI" /><published>2026-12-04T00:00:00+00:00</published><updated>2026-12-17T00:00:00+00:00</updated><id>https://xria-lab.github.io/news/2026/12/04/ieee-tale-2026</id><content type="html" xml:base="https://xria-lab.github.io/news/2026/12/04/ieee-tale-2026/"><![CDATA[<p>Kaveh Amouzgar attended <strong><a href="https://tale-conference.org/2026">IEEE TALE 2026</a></strong>, the IEEE International Conference on Teaching, Assessment, and Learning for Engineering, held on 2–4 December 2026 in Pattaya, Thailand, under the theme <em>AI-Augmented Learning</em>. He presented three papers written together with Omid Mirmotahari from the University of Oslo and other colleagues.</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="Kaveh Amouzgar and Omid Mirmotahari at IEEE TALE 2026 in Pattaya">
+    <img src="/images/news/tale2026-banner.jpg" style="
+        width: 700px;
+        max-height: unset;
+      " alt="Kaveh Amouzgar and Omid Mirmotahari at IEEE TALE 2026 in Pattaya" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      Kaveh Amouzgar and Omid Mirmotahari at IEEE TALE 2026 in Pattaya
+
+    </figcaption>
+  
+</figure>
+
+<p>When a language model can summarise and critique research papers in minutes, a written literature summary no longer shows that students have read and understood the papers. In our master’s course on production systems modelling and optimisation, we therefore replaced the written summary with a live group seminar: 36 student groups (97 students) discussed self-selected papers with a purpose-built chatbot, and the log of that conversation became the assessed work. The three papers look at this design from different angles: how students experienced it, whether AI can grade the resulting logs, and whether the explanations AI graders give can be trusted.</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="From a written summary of two papers to a live group dialogue with a chatbot">
+    <img src="/images/news/tale2026-dialogue-slide.jpg" style="
+        width: 800px;
+        max-height: unset;
+      " alt="From a written summary of two papers to a live group dialogue with a chatbot" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      From a written summary of two papers to a live group dialogue with a chatbot
+
+    </figcaption>
+  
+</figure>
+
+<p><strong>Tutor or Peer? Role-Based Chatbots as Authentic Assessment in the Age of Generative AI</strong><br />
+Kaveh Amouzgar and Omid Mirmotahari</p>
+
+<p>Groups were randomly assigned either an <em>AI Tutor</em>, which probed their understanding through questioning, or an <em>AI Student</em>, a deliberately fallible peer that the students had to teach and correct. Students reported significantly higher engagement and evidence-based reasoning after the seminar. The two roles did not differ in how much reflection they produced, but they elicited it differently: Tutor groups valued the probing follow-up questions, while Student groups more often reflected critically on the AI’s claims and noticed its errors.</p>
+
+<p><strong>Can AI Grade Dialogic Assessment? Human Agreement, Score Severity, and Run-to-Run Reliability</strong><br />
+Kaveh Amouzgar, Omid Mirmotahari, Anna Lidfors Lindqvist, and Matías Urenda Moris</p>
+
+<p>Each seminar log was scored by two human experts, the student group, the seminar chatbot, and three language models (ChatGPT, Claude and Gemini), each run ten times. Agreement with the human experts, score severity and run-to-run stability all depended on the model: ChatGPT agreed most closely but scored about four percentage points higher, Claude showed near-zero bias with moderate agreement, and Gemini showed near-zero agreement and high variation. AI evaluations may serve as supplementary evidence after local validation, but the results do not support autonomous grading.</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="Presenting the paper on AI grading of dialogic assessment">
+    <img src="/images/news/tale2026-presentation.jpg" style="
+        width: 800px;
+        max-height: unset;
+      " alt="Presenting the paper on AI grading of dialogic assessment" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      Presenting the paper on AI grading of dialogic assessment
+
+    </figcaption>
+  
+</figure>
+
+<p><strong>Fluent but Unsupported? Auditing LLM Grading Justifications in Dialogic Assessment</strong><br />
+Omid Mirmotahari, Kaveh Amouzgar, Mehrnaz (Mery) Zadeh, and Yngvar Berg</p>
+
+<p>Every score from a language model comes with a written justification that teachers and students may rely on. Auditing 1,080 justifications from three systems, we found that two systems mostly referred to the group being graded, while the third drew mostly on other groups’ logs and, in some justifications, made claims that contradicted the log it was grading. Fluent, rubric-referenced prose did not reveal these errors; only checking the justification against the retained log did.</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="Questions and discussion after the talk">
+    <img src="/images/news/tale2026-qa.jpg" style="
+        width: 800px;
+        max-height: unset;
+      " alt="Questions and discussion after the talk" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      Questions and discussion after the talk
+
+    </figcaption>
+  
+</figure>
+
+<p>Taken together, the studies show that dialogic assessment with role-based chatbots is a feasible response to generative AI, but that AI grading of the resulting dialogues needs human oversight and checks against the original evidence. We thank the organisers of IEEE TALE 2026 for a well-run conference and the students who took part in the study.</p>
+
+<div class="button-wrapper">
+    <a class="button" href="https://tale-conference.org/2026" data-style="bare" aria-label="fa-solid fa-arrow-up-right-from-square">
+      <i class="icon fa-solid fa-arrow-up-right-from-square"></i>
+      
+        <span>IEEE TALE 2026</span>
+      
+    </a>
+  </div>]]></content><author><name>kaveh-amouzgar</name></author><category term="events" /><category term="publications" /><category term="education" /><summary type="html"><![CDATA[Kaveh Amouzgar attended IEEE TALE 2026, the IEEE International Conference on Teaching, Assessment, and Learning for Engineering, held on 2–4 December 2026 in Pattaya, Thailand, under the theme AI-Augmented Learning. He presented three papers written together with Omid Mirmotahari from the University of Oslo and other colleagues.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://xria-lab.github.io/images/news/tale2026-banner.jpg" /><media:content medium="image" url="https://xria-lab.github.io/images/news/tale2026-banner.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">MANUFACTOR consortium meets in Ancona: XRIA Lab presents progress in WP3</title><link href="https://xria-lab.github.io/news/2026/11/27/manufactor-general-assembly-ancona/" rel="alternate" type="text/html" title="MANUFACTOR consortium meets in Ancona: XRIA Lab presents progress in WP3" /><published>2026-11-27T00:00:00+00:00</published><updated>2026-11-27T00:00:00+00:00</updated><id>https://xria-lab.github.io/news/2026/11/27/manufactor-general-assembly-ancona</id><content type="html" xml:base="https://xria-lab.github.io/news/2026/11/27/manufactor-general-assembly-ancona/"><![CDATA[<p>On 23–24 November 2026, the partners of the Horizon Europe project <a href="/projects/manufactor">MANUFACTOR</a> met at Università Politecnica delle Marche (UNIVPM) in Ancona, Italy, for the project’s general assembly and six-month progress meeting.</p>
 
 <figure class="figure">
   <a class="figure-image" aria-label="The MANUFACTOR consortium at the general assembly in Ancona">
