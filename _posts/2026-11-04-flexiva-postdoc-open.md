@@ -4,8 +4,11 @@ author: kaveh-amouzgar
 tags:
   - positions
   - energy flexibility
-last_modified_at: 2026-11-09
+last_modified_at: 2026-12-17
 ---
+
+{% capture update %}**Update:** applications closed on 27 November 2026 and the selection process is now under way. Thank you to everyone who applied.{% endcapture %}
+{% include alert.html type="info" content=update %}
 
 XRIA Lab is recruiting a **postdoctoral researcher in Industrial Engineering and Management, specializing in energy flexibility in industrial operations**.
 The two-year, full-time position is part of the [FLEXIVA]({{ "projects/flexiva" | relative_url }}) project in the RESILIENT competence centre, co-financed by the Swedish Energy Agency, and is carried out in close collaboration with Scania.
