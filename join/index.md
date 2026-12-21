@@ -14,12 +14,9 @@ We are always looking for motivated students, researchers, and industrial collab
 
 ## Positions
 
-### Postdoc in industrial energy flexibility (FLEXIVA)
+### Postdoc in industrial energy flexibility
 
 **Applications closed** · Selection in progress · Ref. UFV-PA 2026/3382
-
-The call for a postdoctoral researcher in industrial energy flexibility within the [FLEXIVA]({{ "projects/flexiva" | relative_url }}) project closed on 27 November 2026, and the selection process is now under way.
-Thank you to everyone who applied. Applicants will be contacted through Uppsala University's recruitment system.
 
 {% include section.html %}
 
