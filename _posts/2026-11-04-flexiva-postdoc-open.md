@@ -1,6 +1,7 @@
 ---
 title: "We are hiring: postdoc in industrial energy flexibility (FLEXIVA)"
 author: kaveh-amouzgar
+published: false # hidden for now; set to true (or delete this line) to show the post again
 tags:
   - positions
   - energy flexibility
