@@ -1,6 +1,7 @@
 ---
 title: "Upcoming positions: one postdoc and one PhD student"
 author: kaveh-amouzgar
+published: false # hidden for now; set to true (or delete this line) to show the post again
 tags:
   - positions
 last_modified_at: 2026-10-03
