@@ -33,7 +33,9 @@ Assess costs and benefits under different implicit and explicit flexibility mode
 The project builds on XRIA Lab's work on simulation, simulation-based optimization, and energy efficiency in production systems, and on USER's expertise in flexible electricity use and smart grids.
 It is part of the extension of RESILIENT, a competence centre working to make the Swedish energy system more reliable and resource-efficient with low environmental impact.
 
+{% comment %} Postdoc note hidden for now; remove these comment tags to show it again.
 {% capture alert %}The call for a FLEXIVA **postdoctoral researcher** in industrial energy flexibility closed on 27 November 2026, and the selection process is under way. See [Join Us]({{ "join" | relative_url }}).{% endcapture %}
 {% include alert.html type="info" content=alert %}
+{% endcomment %}
 
 {% include button.html link="projects" text="All projects" icon="fa-solid fa-arrow-left" style="bare" %}
